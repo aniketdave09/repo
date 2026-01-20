@@ -1,0 +1,21 @@
+:root {
+  /* Backgrounds */
+  --bg-page: #f2f2f2;        /* main page background */
+  --bg-header: #ffffff;     /* header background */
+  --bg-card: #ffffff;       /* cards, modals */
+
+  /* Text colors */
+  --text-primary: #111827;  /* main text */
+  --text-secondary: #6b7280;/* muted text */
+  --text-inverse: #ffffff;  /* text on dark bg */
+
+  /* Brand / Action colors */
+  --color-primary: #2563eb; /* main brand color */
+  --color-primary-hover: #1d4ed8;
+
+  /* Borders & lines */
+  --border-light: #e5e7eb;
+
+  /* Utility */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+}
